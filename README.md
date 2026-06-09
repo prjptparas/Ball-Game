@@ -5,7 +5,7 @@ A fun and interactive browser-based ball game built with pure HTML5, CSS3, and J
 📸 Screenshots in Asset Folder
 
 # ✨ Features
-🎮 Smooth, responsive gameplay
-🌈 Dynamic ball physics for gameplay
-📱 Mobile-friendly with touch controls
-🌙 Light-themed UI with CSS animations
+🎮 Smooth, responsive gameplay <br>
+🌈 Dynamic ball physics for gameplay <br>
+📱 Mobile-friendly with touch controls <br>
+🌙 Light-themed UI with CSS animations <br>
